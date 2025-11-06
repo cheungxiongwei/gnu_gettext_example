@@ -1,0 +1,5 @@
+.vscode
+/build/
+!/build/i18n/
+!/build/i18n/po/
+!/build/i18n/po/*.po
